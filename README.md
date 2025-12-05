@@ -2,6 +2,7 @@
 My Name Is Muin 
 - 🔭 I’m currently working on "Question This"
 - 🌱 I’m currently learning Hasklell, JS and React
+- ⚡ Fun fact: I hate white rice
 <!--
 **akangmuin/akangmuin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
